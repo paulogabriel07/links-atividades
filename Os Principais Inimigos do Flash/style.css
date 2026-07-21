@@ -1,0 +1,20 @@
+body{
+    background-color: rgb(0, 0, 0);
+}
+h1{
+    color: #ff0d0d;
+    text-align: center;
+}
+h2{
+    color: aliceblue;
+}
+p{
+    color: #ffffff;
+}
+#voltar{
+    background-color: #ffffff;
+    text-align: center;
+}
+#foto{
+    text-align: center;
+}

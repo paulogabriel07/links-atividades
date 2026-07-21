@@ -1,0 +1,20 @@
+body{
+    background-color: black;
+}
+h1{
+    text-align: center;
+    color:aliceblue
+}
+h2{
+    text-align: center;
+    color: aliceblue;
+}
+p{
+    color: aliceblue;
+}
+nav a{
+    color: brown;
+}
+nav{
+    text-align: center;
+}
